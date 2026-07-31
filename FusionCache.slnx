@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="FusionCache.AppHost/FusionCache.AppHost.csproj" />
+  <Project Path="FusionCache.ServiceDefaults/FusionCache.ServiceDefaults.csproj" />
+  <Project Path="FusionCache.WebAPI/FusionCache.WebAPI.csproj" />
+</Solution>
