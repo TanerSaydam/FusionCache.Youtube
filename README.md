@@ -6,7 +6,7 @@ Bu repo, YouTube'da yayınladığım **Fusion Cache** eğitim videosunda gelişt
 
 <a href="https://youtu.be/JkN-Yhl3Ak8" target="_blank">### 🎥 YouTube Videosu</a>
 
-<a href="https://github.com/ZiggyCreatures/FusionCache" target="_blank">### 💻 GitHub Projesi</a>
+<a href="https://github.com/ZiggyCreatures/FusionCache" target="_blank">### 💻 Fusion Cache GitHub Reposu</a>
 
 ---
 
